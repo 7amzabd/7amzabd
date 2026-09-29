@@ -3,8 +3,8 @@
 - 🌱 I’m currently learning ... coding (WEB development- GAME development....)
 - 💞️ I’m looking to collaborate on ... 
 Hamza Bder  
-Software Engineer | Front-End Developer  
-📧 hamza.abd.bder@gmail.com | 📞 +90 552 727 0601 | 🌍 Istanbul, Turkey  
+Software Engineer | Web Developer  
+📧 hamza.abd.bder@gmail.com | 📞 +966 57 039 0438 | 🌍 saudi arabia
 🔗 linkedin.com/in/hamza-bder-9a1350147
 
 <!---
